@@ -1,6 +1,6 @@
 ---
 tile_title_site_url : hex1
-tile_image_site_url: "/Images/collections_content_images/photos11/hex1_1.png"
+tile_image_site_url: "/Images/collections_content_images/photos11/hex1_1.webp"
 tile_image_alt: hexagon with code block next to it against dark background
 tile_description: " "
 date: April 16, 2024
