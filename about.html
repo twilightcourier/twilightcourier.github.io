@@ -71,11 +71,13 @@ css_link2: about
 
                 {% if e.date2 %}
                 <strong> {{e.date | date: "%B %-d"}}-{{e.date2 | date: "%-d, %Y"}} </strong>
-                <a target="_blank" href="  {% link {{ e.e_link }} %}"> {{e.event_name}}</a>,
+                <a target="_blank" href="{{e.e_link}}"> {{e.event_name}}</a>,
                 {{e.e_venue}} <br><br>
 
                 {% else %}
-                <strong> {{e.date | date: "%B %-d, %Y"}}</strong> {{e.event_name}}, {{e.e_venue}} <br><br>
+                <strong> {{e.date | date: "%B %-d, %Y"}}</strong>
+                <a target="_blank" href="{{e.e_link}}"> {{e.event_name}}</a>
+                {{e.e_venue}} <br><br>
                 {% endif %}
 
                 {% endfor %}
@@ -99,8 +101,8 @@ css_link2: about
                 {{e.e_venue}} <br><br>
 
                 {% else %}
-                <strong> {{e.date | date: "%B %-d, %Y"}}</strong> 
-                 <a target="_blank" href="{{e.e_link}}"> {{e.event_name}}</a>
+                <strong> {{e.date | date: "%B %-d, %Y"}}</strong>
+                <a target="_blank" href="{{e.e_link}}"> {{e.event_name}}</a>
                 {{e.e_venue}} <br><br>
                 {% endif %}
 
