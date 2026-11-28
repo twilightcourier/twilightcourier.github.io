@@ -93,7 +93,7 @@ The exhibition also featured a workshop day for local schoolchildren. Riikka Art
 <br><br>
 The main point I was trying to convey in the workshop is that, creating interesting patterns and effects is relatively easy. With only a flashlight and a glass you can do a lot for decorating and modifying a space. The animation I created for VIRTA started as a digital painting. You can easily take your art and turn it into a video installation or add a layer of textures onto an art piece.
 <br><br>
-In the next iteration of the workshop, I would like allow students to make their own images, and then use their photos as the texture source on a 3D object, and have the students be able to see the output of a projector decorating a space with their own works.
+In the next iteration of the workshop, I would like to allow students to make their own images, and then use their photos as the texture source on a 3D object, and have the students be able to see the output of a projector decorating a space with their own works.
 <br><br>
 If your interested in taking lessons to learn about 3D modelling, media design, audio-reactive content, VJing, you can contact me and setup a time through the following link. 
 <br><br>
