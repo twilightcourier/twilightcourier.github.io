@@ -1,5 +1,5 @@
 ---
-tile_title_site_url : VIRTA
+tile_title_site_url: VIRTA
 tile_image_site_url: "/Images/collections_content_images/articles/virta/installation1.webp"
 tile_image_alt: UV Paint Light Installation Colourful designs and painted fabrics in Toivakka Church
 tile_description: "Light Art And Video Installation In A Village Church"
